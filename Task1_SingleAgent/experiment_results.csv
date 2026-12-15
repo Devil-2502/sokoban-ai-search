@@ -1,0 +1,11 @@
+Map,Algorithm,Time (s),Nodes Expanded,Max Frontier,Cost
+map_1box.txt,UCS,0.0000,6,6,2
+map_1box.txt,A*,0.0000,4,4,2
+map_2box.txt,UCS,0.0010,30,28,5
+map_2box.txt,A*,0.0000,18,14,5
+map_3box.txt,UCS,0.0012,149,123,8
+map_3box.txt,A*,0.0000,60,52,8
+map_4box.txt,UCS,0.0060,642,452,11
+map_4box.txt,A*,0.0030,185,130,11
+map_5box.txt,UCS,0.0186,2754,1950,14
+map_5box.txt,A*,0.0100,549,378,14
