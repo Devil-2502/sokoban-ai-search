@@ -3,6 +3,8 @@
 Đồ án giữa kỳ môn **Nhập môn Trí tuệ Nhân tạo (503043)** — Trường Đại học Tôn Đức Thắng
 GVHD: ThS. Dung Cẩm Quang — Nhóm 21
 
+![Demo: A* giải map ví dụ của đề](docs/demo.gif)
+
 ## Thành viên và phân công
   
 |    MSSV  |   Họ và tên  | Nhiệm vụ |
